@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Wydawnictwo Prawdziwy Sukces - książki o pieniądzach i rozwoju osobistym</title>
+<meta name="description" content="Internetowe Wydawnictwo Prawdziwy Sukces: książki o pieniądzach, rozwoju osobistym i odwadze w działaniu. Natychmiastowy dostęp do publikacji i 100 dni na zwrot.">
+<link rel="canonical" href="https://prawdziwysukces.pl/">
+<meta property="og:title" content="Wydawnictwo Prawdziwy Sukces">
+<meta property="og:description" content="Książki o pieniądzach, rozwoju i sukcesie. Zacznij od jednej książki.">
+<meta property="og:image" content="https://prawdziwysukces.pl/img/najwiekszy-w-historii-683.webp">
+<meta name="theme-color" content="#0b0b0a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/newsreader-pl.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Newsreader";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/newsreader-pl.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{
+  --czern:#0b0b0a; --czern2:#151412;
+  --zloto:#c8a452; --zloto-jasne:#ecd487; --zloto-tekst:#7a5a17;
+  --szary:#f2f3f5; --linia:#e3e5e8; --tekst:#16161a; --tekst2:#4a4d55;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --szer:1240px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tekst);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--szer);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,54px)}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font:600 16px/1 var(--sans);text-decoration:none;border:1px solid transparent;border-radius:2px;transition:background .2s,color .2s,border-color .2s;cursor:pointer}
+.btn-zloto{background:var(--zloto);color:#0b0b0a}
+.btn-zloto:hover{background:var(--zloto-jasne)}
+.btn-ramka{border-color:rgba(236,212,135,.6);color:#fff}
+.btn-ramka:hover{border-color:var(--zloto-jasne);color:var(--zloto-jasne)}
+.btn-czarny{background:var(--czern);color:#fff}
+.btn-czarny:hover{background:#2a2924}
+
+/* motyw z logo: złota linia przechodząca przez pierścień PS */
+.linia{display:flex;align-items:center;gap:0;height:14px;margin:18px 0 0;width:min(280px,70%)}
+.linia::before{content:"";width:14px;height:14px;border:1.5px solid var(--zloto);border-radius:50%;flex:none;order:1}
+.linia::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--zloto),rgba(200,164,82,0));order:2}
+.linia.srodek{margin-left:auto;margin-right:auto;width:min(360px,80%)}
+.linia.srodek{background:none}
+.linia.srodek::after{background:linear-gradient(90deg,var(--zloto),rgba(200,164,82,0))}
+.linia.srodek span{height:1px;flex:1;background:linear-gradient(270deg,var(--zloto),rgba(200,164,82,0));order:0}
+
+/* nagłówek */
+.top{position:absolute;inset:0 0 auto 0;z-index:20;color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;max-width:none;padding:0 clamp(20px,3vw,48px)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:46px;height:46px;flex:none}
+.logo b{font:500 22px/1 var(--serif);letter-spacing:-.01em}
+.logo b span{color:var(--zloto-jasne)}
+.logo small{display:block;font:600 10px/1 var(--sans);letter-spacing:.18em;color:rgba(255,255,255,.62);margin-top:6px}
+.menu{display:flex;align-items:center;gap:30px}
+.menu a{font-size:15px;font-weight:500;text-decoration:none;color:rgba(255,255,255,.88)}
+.menu a:hover{color:var(--zloto-jasne)}
+.menu .koszyk{border:1px solid rgba(236,212,135,.55);padding:10px 16px;color:#fff}
+.burger{display:none;width:48px;height:48px;border:1px solid rgba(236,212,135,.55);border-radius:50%;background:rgba(11,11,10,.35);color:#fff;cursor:pointer;align-items:center;justify-content:center}
+.burger i,.burger i::before,.burger i::after{display:block;width:20px;height:1.5px;background:currentColor;position:relative}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0}
+.burger i::before{top:-6px}.burger i::after{top:6px}
+
+/* pierwszy ekran: ściana okładek wydawnictwa */
+.hero{padding:0;position:relative;min-height:100vh;min-height:100svh;background:var(--czern);color:#fff;overflow:hidden;display:flex}
+.sciana{position:absolute;inset:-2% -2%;display:grid;grid-template-columns:repeat(8,1fr);gap:10px;transform:rotate(-4deg) scale(1.08);transform-origin:60% 40%}
+.sciana img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:2px}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(11,11,10,.9) 0,rgba(11,11,10,0) 150px),
+  linear-gradient(90deg,rgba(11,11,10,.97) 0%,rgba(11,11,10,.9) 36%,rgba(11,11,10,.62) 60%,rgba(11,11,10,.5) 100%),
+  linear-gradient(0deg,rgba(11,11,10,.85),rgba(11,11,10,0) 30%);z-index:1}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1680px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:40px;padding:110px clamp(20px,5vw,96px) 56px}
+.hero h1{font-size:clamp(40px,4.2vw,70px);max-width:13em}
+.hero h1 em{font-style:normal;color:var(--zloto-jasne)}
+.hero .opis{font-size:clamp(17px,1.25vw,20px);color:rgba(255,255,255,.82);max-width:46ch;margin-top:22px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero .fakty{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:34px;font-size:14px;color:rgba(255,255,255,.7)}
+.hero .fakty span{display:flex;align-items:center;gap:9px}
+.hero .fakty span::before{content:"";width:8px;height:8px;border:1.5px solid var(--zloto);border-radius:50%}
+.okladka{justify-self:center;position:relative;width:min(380px,100%,calc((100svh - 230px)*.667))}
+.okladka img{width:100%;box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 0 1px rgba(236,212,135,.35)}
+.okladka figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:16px;font-size:14px;color:rgba(255,255,255,.75)}
+.okladka figcaption b{color:var(--zloto-jasne);font-weight:600}
+
+/* sekcje */
+section{padding:clamp(64px,8vw,112px) 0}
+.szary{background:var(--szary)}
+.naglowek{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px}
+.naglowek p{max-width:52ch;color:var(--tekst2);margin-top:14px;font-size:17px}
+
+/* bestseller */
+.best{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:center}
+.best .ok{position:relative}
+.best .ok img{width:100%;max-width:440px;box-shadow:0 24px 60px rgba(11,11,10,.28)}
+.best .nr{font:500 15px/1 var(--sans);color:var(--zloto-tekst);letter-spacing:.04em}
+.best h2{margin-top:14px}
+.best .autor{margin-top:10px;color:var(--tekst2);font-size:17px}
+.best .tekst{margin-top:22px;font-size:18px;color:#2b2d33;max-width:56ch}
+.best .tekst+.tekst{margin-top:14px}
+.zakup{display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px;margin-top:30px;padding-top:26px;border-top:1px solid var(--linia)}
+.cena{font:500 40px/1 var(--serif)}
+.cena small{display:block;font:500 13px/1.3 var(--sans);color:var(--tekst2);margin-top:6px}
+
+/* półka (przesuwana) */
+.polka-wrap{position:relative}
+.polka{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(200px,19vw,250px);gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:6px 20px 24px;margin:0 -20px;scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
+.polka::-webkit-scrollbar{display:none}
+.polka.ciagnie{cursor:grabbing;scroll-snap-type:none}
+.ksiazka{scroll-snap-align:start;display:flex;flex-direction:column;text-decoration:none}
+.ksiazka img{width:100%;aspect-ratio:2/3;object-fit:cover;box-shadow:0 14px 30px rgba(11,11,10,.18);transition:transform .25s}
+.ksiazka:hover img{transform:translateY(-4px)}
+.ksiazka h3{font-size:21px;margin-top:16px}
+.ksiazka .a{font-size:14px;color:var(--tekst2);margin-top:4px}
+.ksiazka .o{font-size:15px;color:#33363d;margin-top:10px;line-height:1.5}
+.ksiazka .dol{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:14px}
+.ksiazka .dol b{font:500 22px/1 var(--serif)}
+.ksiazka .dol span{font-size:14px;font-weight:600;color:var(--zloto-tekst)}
+.strzalki{display:flex;gap:10px}
+.strzalki button{width:52px;height:52px;border:1px solid #c9ccd2;background:#fff;border-radius:50%;cursor:pointer;color:var(--tekst);display:flex;align-items:center;justify-content:center}
+.strzalki button:hover{border-color:var(--czern)}
+.strzalki svg{width:20px;height:20px}
+.polka-tytul{display:flex;align-items:center;gap:16px;margin:8px 0 22px;font:600 13px/1 var(--sans);letter-spacing:.08em;color:var(--zloto-tekst)}
+.polka-tytul::after{content:"";height:1px;flex:1;background:var(--linia)}
+.polka-wrap+.polka-tytul{margin-top:40px}
+
+/* stare / nowe myślenie */
+.mysl{background:var(--czern);color:#fff;overflow:hidden}
+.mysl h2{max-width:20ch}
+.mysl .wstep{color:rgba(255,255,255,.75);max-width:58ch;margin-top:18px;font-size:18px}
+.zmiana{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(18px,3vw,40px);align-items:stretch;margin-top:48px}
+.zmiana blockquote{margin:0;padding:clamp(24px,3vw,40px);border:1px solid rgba(255,255,255,.14);font:400 clamp(22px,2.3vw,32px)/1.3 var(--serif)}
+.zmiana blockquote small{display:block;font:600 13px/1 var(--sans);letter-spacing:.08em;margin-bottom:18px;color:rgba(255,255,255,.55)}
+.zmiana .nowe{border-color:var(--zloto);background:linear-gradient(160deg,rgba(200,164,82,.16),rgba(200,164,82,0) 70%)}
+.zmiana .nowe small{color:var(--zloto-jasne)}
+.zmiana .strz{display:flex;align-items:center;justify-content:center}
+.zmiana .strz i{display:block;width:clamp(40px,5vw,72px);height:1px;background:var(--zloto);position:relative}
+.zmiana .strz i::after{content:"";position:absolute;right:-2px;top:-6px;width:12px;height:12px;border:1.5px solid var(--zloto);border-radius:50%;background:var(--czern)}
+.mysl .efekt{margin-top:34px;color:rgba(255,255,255,.8);font-size:18px;max-width:60ch}
+.mysl .efekt b{color:var(--zloto-jasne);font-weight:600}
+
+/* gwarancja */
+.gwar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px);align-items:start}
+.gwar .duza{font:500 clamp(110px,16vw,220px)/.8 var(--serif);color:var(--czern);letter-spacing:-.04em}
+.gwar .duza span{display:block;font:600 15px/1 var(--sans);letter-spacing:.08em;color:var(--zloto-tekst);margin-top:20px}
+.gwar h2{margin-top:34px;font-size:clamp(28px,3.2vw,42px)}
+.gwar .lead{margin-top:16px;color:var(--tekst2);font-size:17px;max-width:48ch}
+.kroki{list-style:none;margin:0;padding:0;counter-reset:k}
+.kroki li{counter-increment:k;display:grid;grid-template-columns:64px 1fr;gap:6px 18px;padding:26px 0;border-top:1px solid #d9dce1}
+.kroki li:last-child{border-bottom:1px solid #d9dce1}
+.kroki li::before{content:"0" counter(k);grid-row:span 2;font:500 34px/1 var(--serif);color:var(--zloto-tekst)}
+.kroki b{font:500 23px/1.2 var(--serif)}
+.kroki p{color:var(--tekst2)}
+.kroki a{color:var(--tekst);font-weight:600}
+
+/* współpraca */
+.wsp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2.5vw,32px)}
+.karta{position:relative;padding:clamp(28px,4vw,52px);border:1px solid var(--linia);display:flex;flex-direction:column;gap:16px;min-height:100%}
+.karta.ciemna{background:var(--czern);color:#fff;border-color:var(--czern)}
+.karta .num{font:600 13px/1 var(--sans);letter-spacing:.08em;color:var(--zloto-tekst)}
+.karta.ciemna .num{color:var(--zloto-jasne)}
+.karta h3{font-size:clamp(28px,3vw,40px)}
+.karta p{color:var(--tekst2);font-size:17px}
+.karta.ciemna p{color:rgba(255,255,255,.75)}
+.karta ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.karta li{font-size:14px;padding:7px 12px;border:1px solid var(--linia)}
+.karta.ciemna li{border-color:rgba(255,255,255,.2)}
+.karta .btn{align-self:flex-start;margin-top:auto}
+
+/* stopka */
+footer{background:var(--czern);color:rgba(255,255,255,.72);padding:64px 0 28px;font-size:15px}
+.st{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer .logo{color:#fff}
+footer .opis{margin-top:18px;max-width:40ch}
+footer h4{font:600 13px/1 var(--sans);letter-spacing:.08em;color:var(--zloto-jasne);margin:0 0 16px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--zloto-jasne)}
+footer .tel{font:500 24px/1.2 var(--serif);color:#fff}
+.st-dol{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 24px;margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:13px}
+
+/* pasek zakupu na telefonie: dopiero po przewinięciu za pierwszy ekran */
+.pasek{display:none}
+@media (max-width:760px){
+  .pasek{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:10px;align-items:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,11,10,.97);color:#fff;transform:translateY(105%);transition:transform .32s cubic-bezier(.3,.7,.4,1);border-top:1px solid rgba(236,212,135,.3)}
+  .pasek.widac{transform:none}
+  .pasek .t{flex:1;min-width:0;font-size:13px;line-height:1.3;color:rgba(255,255,255,.75)}
+  .pasek .t b{display:block;color:#fff;font:500 17px/1.2 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pasek .btn{min-height:46px;padding:0 18px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){.pasek{transition:none}.ksiazka img{transition:none}html{scroll-behavior:auto}}
+
+/* menu mobilne */
+.mob{position:fixed;inset:0;z-index:60;background:var(--czern);color:#fff;padding:24px 22px;display:flex;flex-direction:column;gap:8px;transform:translateX(100%);transition:transform .3s;visibility:hidden}
+.mob.otw{transform:none;visibility:visible}
+.mob .zamknij{align-self:flex-end;width:48px;height:48px;border:1px solid rgba(236,212,135,.55);border-radius:50%;background:none;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.mob a{font:500 30px/1.25 var(--serif);text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.mob .kontakt{margin-top:auto;font-size:15px;color:rgba(255,255,255,.7)}
+.mob .kontakt a{font:500 22px/1.4 var(--serif);border:0;padding:0;color:var(--zloto-jasne)}
+
+@media (max-width:1080px){
+  .menu{display:none}
+  .burger{display:inline-flex}
+  .hero-in{grid-template-columns:1fr}
+  .okladka{display:none}
+  .sciana{grid-template-columns:repeat(6,1fr)}
+}
+@media (max-width:860px){
+  .best,.gwar,.wsp{grid-template-columns:1fr}
+  .best .ok img{max-width:300px;margin:0 auto}
+  .zmiana{grid-template-columns:1fr}
+  .zmiana .strz{transform:rotate(90deg);height:40px}
+  .st{grid-template-columns:1fr 1fr}
+  .st>div:first-child{grid-column:1/-1}
+  .strzalki{display:none}
+}
+@media (max-width:760px){
+  .top .wrap{height:72px}
+  .logo svg{width:40px;height:40px}
+  .logo b{font-size:19px}
+  .logo small{font-size:9px}
+  .sciana{grid-template-columns:repeat(2,1fr);gap:10px;inset:58px -18% auto -18%;transform:rotate(-6deg);transform-origin:50% 0}
+  .hero::after{background:linear-gradient(180deg,rgba(11,11,10,.96) 0,rgba(11,11,10,.75) 80px,rgba(11,11,10,0) 150px),linear-gradient(0deg,rgba(11,11,10,1) 0%,rgba(11,11,10,.96) 40%,rgba(11,11,10,.55) 62%,rgba(11,11,10,.15) 82%)}
+  .hero-in{align-items:end;padding:96px 20px 28px;gap:0}
+  .hero h1{font-size:clamp(33px,9.6vw,44px)}
+  .hero .opis{font-size:16px;margin-top:14px;line-height:1.5}
+  .hero .cta{margin-top:24px;flex-direction:column;gap:10px}
+  .hero .cta .btn{width:100%}
+  .hero .fakty{margin-top:18px;font-size:13px;gap:6px 18px}
+  .naglowek{display:block;margin-bottom:28px}
+  .polka{grid-auto-columns:64%}
+  .cena{font-size:34px}
+  .zakup .btn{width:100%}
+  .karta .btn{width:100%}
+}
+@media (max-width:760px) and (max-height:700px){
+  .hero-in{padding-top:84px;padding-bottom:20px}
+  .hero h1{font-size:31px}
+  .hero .opis{font-size:15px;margin-top:10px}
+  .hero .cta{margin-top:18px}
+  .hero .cta .btn{min-height:48px}
+  .hero .fakty{display:none}
+}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="PrawdziwySukces.pl - strona główna">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="#0b0b0a" stroke="#c8a452" stroke-width="1.5"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#c8a452" stroke-opacity=".45" stroke-width=".8"/><text x="24" y="30.5" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="600" fill="#ecd487">PS</text></svg>
+      <span><b>Prawdziwy<span>Sukces</span>.pl</b><small>INTERNETOWE WYDAWNICTWO</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu główne">
+      <a href="#bestseller">Bestseller</a>
+      <a href="#ksiazki">Książki</a>
+      <a href="#gwarancja">100 dni na zwrot</a>
+      <a href="#wspolpraca">Dla autorów</a>
+      <a href="#wspolpraca">Zarabiaj z nami</a>
+      <a class="koszyk" href="#ksiazki">Koszyk (0)</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mob"><i></i></button>
+  </div>
+</header>
+
+<nav class="mob" id="mob" aria-label="Menu mobilne">
+  <button class="zamknij" type="button" aria-label="Zamknij menu">&times;</button>
+  <a href="#bestseller">Bestseller</a>
+  <a href="#ksiazki">Książki</a>
+  <a href="#gwarancja">100 dni na zwrot</a>
+  <a href="#wspolpraca">Dla autorów</a>
+  <a href="#wspolpraca">Zarabiaj z nami</a>
+  <a href="#ksiazki">Koszyk (0)</a>
+  <p class="kontakt">Wydawnictwo<br><a href="tel:+48630430730">+48 630 430 730</a><br><a href="mailto:info@prawdziwysukces.pl">info@prawdziwysukces.pl</a></p>
+</nav>
+
+<main>
+<section class="hero" aria-label="Wydawnictwo Prawdziwy Sukces">
+  <div class="sciana" aria-hidden="true"><img src="img/najwiekszy-w-historii-360.webp" srcset="img/najwiekszy-w-historii-360.webp 360w, img/najwiekszy-w-historii-683.webp 683w, img/najwiekszy-w-historii-1024.webp 1024w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/psychologia-pieniedzy-norman-360.webp" srcset="img/psychologia-pieniedzy-norman-360.webp 360w, img/psychologia-pieniedzy-norman-683.webp 683w, img/psychologia-pieniedzy-norman-1024.webp 1024w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/prawo-odwagi-leo-360.webp" srcset="img/prawo-odwagi-leo-360.webp 360w, img/prawo-odwagi-leo-683.webp 683w, img/prawo-odwagi-leo-1024.webp 1024w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/nawyki-warte-fortune-360.webp" srcset="img/nawyki-warte-fortune-360.webp 360w, img/nawyki-warte-fortune-683.webp 683w, img/nawyki-warte-fortune-1024.webp 1024w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/efekt-motyla-konrad-360.webp" srcset="img/efekt-motyla-konrad-360.webp 360w, img/efekt-motyla-konrad-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/czas-to-pieniadz-360.webp" srcset="img/czas-to-pieniadz-360.webp 360w, img/czas-to-pieniadz-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/potega-podswiadomosci-david-360.webp" srcset="img/potega-podswiadomosci-david-360.webp 360w, img/potega-podswiadomosci-david-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/mysl-i-bogac-360.webp" srcset="img/mysl-i-bogac-360.webp 360w, img/mysl-i-bogac-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/obudz-w-sobie-360.webp" srcset="img/obudz-w-sobie-360.webp 360w, img/obudz-w-sobie-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/maksimum-osiagniec-marcus-360.webp" srcset="img/maksimum-osiagniec-marcus-360.webp 360w, img/maksimum-osiagniec-marcus-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/precz-z-nerwami-360.webp" srcset="img/precz-z-nerwami-360.webp 360w, img/precz-z-nerwami-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/kryptorewolucja-dr-janusz-360.webp" srcset="img/kryptorewolucja-dr-janusz-360.webp 360w, img/kryptorewolucja-dr-janusz-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/asertywnosc-w-praktyce-360.webp" srcset="img/asertywnosc-w-praktyce-360.webp 360w, img/asertywnosc-w-praktyce-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/zorganizuj-sie-oskar-360.webp" srcset="img/zorganizuj-sie-oskar-360.webp 360w, img/zorganizuj-sie-oskar-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/balsam-dla-duszy-360.webp" srcset="img/balsam-dla-duszy-360.webp 360w, img/balsam-dla-duszy-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt=""><img src="img/twoje-zdrowie-nie-360.webp" srcset="img/twoje-zdrowie-nie-360.webp 360w, img/twoje-zdrowie-nie-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"><img src="img/najwiekszy-w-historii-360.webp" srcset="img/najwiekszy-w-historii-360.webp 360w, img/najwiekszy-w-historii-683.webp 683w, img/najwiekszy-w-historii-1024.webp 1024w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"><img src="img/psychologia-pieniedzy-norman-360.webp" srcset="img/psychologia-pieniedzy-norman-360.webp 360w, img/psychologia-pieniedzy-norman-683.webp 683w, img/psychologia-pieniedzy-norman-1024.webp 1024w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"><img src="img/prawo-odwagi-leo-360.webp" srcset="img/prawo-odwagi-leo-360.webp 360w, img/prawo-odwagi-leo-683.webp 683w, img/prawo-odwagi-leo-1024.webp 1024w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"><img src="img/nawyki-warte-fortune-360.webp" srcset="img/nawyki-warte-fortune-360.webp 360w, img/nawyki-warte-fortune-683.webp 683w, img/nawyki-warte-fortune-1024.webp 1024w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"><img src="img/efekt-motyla-konrad-360.webp" srcset="img/efekt-motyla-konrad-360.webp 360w, img/efekt-motyla-konrad-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"><img src="img/czas-to-pieniadz-360.webp" srcset="img/czas-to-pieniadz-360.webp 360w, img/czas-to-pieniadz-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"><img src="img/potega-podswiadomosci-david-360.webp" srcset="img/potega-podswiadomosci-david-360.webp 360w, img/potega-podswiadomosci-david-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"><img src="img/mysl-i-bogac-360.webp" srcset="img/mysl-i-bogac-360.webp 360w, img/mysl-i-bogac-683.webp 683w" sizes="(max-width:760px) 72vw, 14vw" width="360" height="540" alt="" loading="lazy"></div>
+  <div class="hero-in">
+    <div>
+      <h1>Książki o pieniądzach i rozwoju. <em>Zacznij od jednej.</em></h1>
+      <p class="opis">Internetowe wydawnictwo z poradnikami, które pomagają inaczej spojrzeć na pieniądze, podejmować lepsze decyzje i odważniej budować własny sukces.</p>
+      <div class="cta">
+        <a class="btn btn-zloto" href="#bestseller">Sprawdź bestseller</a>
+        <a class="btn btn-ramka" href="#ksiazki">Zobacz wszystkie książki</a>
+      </div>
+      <p class="fakty"><span>Natychmiastowy dostęp</span><span>100 dni na zwrot</span><span>Polski wydawca</span></p>
+    </div>
+    <figure class="okladka">
+      <img src="img/najwiekszy-w-historii-683.webp" width="683" height="1024" alt="Okładka książki Największy w historii sekret robienia pieniędzy, Joe Marshal" fetchpriority="high">
+      <figcaption><span>Bestseller wydawnictwa</span><b>9,99 zł</b></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="bestseller">
+  <div class="wrap best">
+    <div class="ok"><img src="img/najwiekszy-w-historii-683.webp" width="683" height="1024" loading="lazy" alt="Okładka książki Największy w historii sekret robienia pieniędzy, Joe Marshal"></div>
+    <div>
+      <p class="nr">Bestseller internetowego wydawnictwa</p>
+      <h2>Największy w historii sekret robienia pieniędzy</h2>
+      <p class="autor">Joe Marshal</p>
+      <div class="linia" aria-hidden="true"></div>
+      <p class="tekst">Ludzie, którzy mają dużo pieniędzy, nie są mądrzejsi ani lepsi od Ciebie. Po prostu wiedzą coś, czego Ty jeszcze nie wiesz. Ta książka pokazuje proste zasady, dzięki którym zaczniesz inaczej patrzeć na swój portfel i swoje możliwości.</p>
+      <p class="tekst">Bez obietnic magii: sposób myślenia, który może zmienić Twoje podejście do zarabiania i działania. Nie musisz być ekspertem od finansów ani mieć kapitału.</p>
+      <div class="zakup">
+        <p class="cena">9,99 zł<small>wersja elektroniczna, dostęp od razu po zakupie</small></p>
+        <a class="btn btn-czarny" href="#bestseller">Dodaj do koszyka</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="szary" id="ksiazki">
+  <div class="wrap">
+    <div class="naglowek">
+      <div>
+        <h2>Półka wydawnictwa</h2>
+        <div class="linia" aria-hidden="true"></div>
+        <p>Poradniki o pieniądzach, nawykach, odwadze i spokoju. Każda książka w wersji elektronicznej, z natychmiastowym dostępem.</p>
+      </div>
+      <div class="strzalki" data-dla="p1"><button type="button" aria-label="Poprzednie książki" data-kier="-1"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button type="button" aria-label="Następne książki" data-kier="1"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m7.5 4 6 6-6 6"/></svg></button></div>
+    </div>
+    <p class="polka-tytul">PIENIĄDZE I BIZNES</p>
+    <div class="polka-wrap"><div class="polka" id="p1"><a class="ksiazka" href="#ksiazki"><img src="img/psychologia-pieniedzy-norman-360.webp" srcset="img/psychologia-pieniedzy-norman-360.webp 360w, img/psychologia-pieniedzy-norman-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Psychologia pieniędzy, Norman Tracy"><h3>Psychologia pieniędzy</h3><p class="a">Norman Tracy</p><p class="o">Jak myślenie, emocje i nawyki wpływają na to, ile naprawdę zarabiasz.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/nawyki-warte-fortune-360.webp" srcset="img/nawyki-warte-fortune-360.webp 360w, img/nawyki-warte-fortune-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Nawyki warte fortunę, Olivia Rockefeller"><h3>Nawyki warte fortunę</h3><p class="a">Olivia Rockefeller</p><p class="o">Codzienne rytuały i strategie, które budują bogactwo i wolność.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/mysl-i-bogac-360.webp" srcset="img/mysl-i-bogac-360.webp 360w, img/mysl-i-bogac-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Myśl i bogać się, Adam Prosper"><h3>Myśl i bogać się</h3><p class="a">Adam Prosper</p><p class="o">Jak zmienić swoje myślenie w prawdziwe bogactwo.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/czas-to-pieniadz-360.webp" srcset="img/czas-to-pieniadz-360.webp 360w, img/czas-to-pieniadz-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Czas to pieniądz, Markus Gold"><h3>Czas to pieniądz</h3><p class="a">Markus Gold</p><p class="o">Jak lepiej zarządzać czasem, zwiększać dochody i mieć więcej wolności.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/kryptorewolucja-dr-janusz-360.webp" srcset="img/kryptorewolucja-dr-janusz-360.webp 360w, img/kryptorewolucja-dr-janusz-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Kryptorewolucja, Dr Janusz Modzelewski"><h3>Kryptorewolucja</h3><p class="a">Dr Janusz Modzelewski</p><p class="o">Kryptowaluty jako sposób na budowanie majątku i niezależności.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/maksimum-osiagniec-marcus-360.webp" srcset="img/maksimum-osiagniec-marcus-360.webp 360w, img/maksimum-osiagniec-marcus-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Maksimum osiągnięć, Marcus Prime"><h3>Maksimum osiągnięć</h3><p class="a">Marcus Prime</p><p class="o">Sprawdzony system realizowania nawet największych celów.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/efekt-motyla-konrad-360.webp" srcset="img/efekt-motyla-konrad-360.webp 360w, img/efekt-motyla-konrad-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Efekt motyla, Konrad Sterling"><h3>Efekt motyla</h3><p class="a">Konrad Sterling</p><p class="o">Jak małe zmiany wywołują wielkie rezultaty w życiu.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a></div></div>
+    <p class="polka-tytul">ROZWÓJ, ODWAGA, SPOKÓJ</p>
+    <div class="polka-wrap"><div class="polka" id="p2"><a class="ksiazka" href="#ksiazki"><img src="img/potega-podswiadomosci-david-360.webp" srcset="img/potega-podswiadomosci-david-360.webp 360w, img/potega-podswiadomosci-david-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Potęga podświadomości, David Root"><h3>Potęga podświadomości</h3><p class="a">David Root</p><p class="o">Jak wykorzystać ukrytą siłę swojego umysłu.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/prawo-odwagi-leo-360.webp" srcset="img/prawo-odwagi-leo-360.webp 360w, img/prawo-odwagi-leo-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Prawo odwagi, Leo Hastler"><h3>Prawo odwagi</h3><p class="a">Leo Hastler</p><p class="o">Działaj mimo strachu.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/obudz-w-sobie-360.webp" srcset="img/obudz-w-sobie-360.webp 360w, img/obudz-w-sobie-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Obudź w sobie olbrzyma, Leonardo Bi"><h3>Obudź w sobie olbrzyma</h3><p class="a">Leonardo Bi</p><p class="o">Jak uwolnić potencjał i żyć na własnych zasadach.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/asertywnosc-w-praktyce-360.webp" srcset="img/asertywnosc-w-praktyce-360.webp 360w, img/asertywnosc-w-praktyce-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Asertywność w praktyce, Patryk Wierzba"><h3>Asertywność w praktyce</h3><p class="a">Patryk Wierzba</p><p class="o">Jak stawiać granice, mówić „nie” i budować szacunek w relacjach.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/precz-z-nerwami-360.webp" srcset="img/precz-z-nerwami-360.webp 360w, img/precz-z-nerwami-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Precz z nerwami, Karolina Badyr"><h3>Precz z nerwami</h3><p class="a">Karolina Badyr</p><p class="o">Jak odzyskać spokój, równowagę i kontrolę nad emocjami.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/zorganizuj-sie-oskar-360.webp" srcset="img/zorganizuj-sie-oskar-360.webp 360w, img/zorganizuj-sie-oskar-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Zorganizuj się, Oskar Netto"><h3>Zorganizuj się</h3><p class="a">Oskar Netto</p><p class="o">Prosty system na więcej czasu, porządek i kontrolę nad życiem.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/balsam-dla-duszy-360.webp" srcset="img/balsam-dla-duszy-360.webp 360w, img/balsam-dla-duszy-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Balsam dla duszy, Oliwia Majewska"><h3>Balsam dla duszy</h3><p class="a">Oliwia Majewska</p><p class="o">Ukojenie, siła i dobra energia na każdy dzień.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a><a class="ksiazka" href="#ksiazki"><img src="img/twoje-zdrowie-nie-360.webp" srcset="img/twoje-zdrowie-nie-360.webp 360w, img/twoje-zdrowie-nie-683.webp 683w" sizes="(max-width:760px) 64vw, 250px" width="360" height="540" loading="lazy" alt="Okładka książki Twoje zdrowie nie jest na promocji, Dr n. med. Aleksander Wysocki"><h3>Twoje zdrowie nie jest na promocji</h3><p class="a">Dr n. med. Aleksander Wysocki</p><p class="o">Jak zadbać o zdrowie, energię i długie życie.</p><p class="dol"><b>9,99 zł</b><span>Do koszyka</span></p></a></div></div>
+  </div>
+</section>
+
+<section class="mysl">
+  <div class="wrap">
+    <h2>Zmiana zaczyna się w głowie</h2>
+    <div class="linia" aria-hidden="true"></div>
+    <p class="wstep">Ludzie, którzy nie mają pieniędzy, ciągle myślą o brakach i kłopotach. Ludzie zamożni myślą o możliwościach i rozwiązaniach. Brzmi prosto, ale od tego zaczyna się każda nasza książka.</p>
+    <div class="zmiana">
+      <blockquote><small>STARE MYŚLENIE</small>„Nie stać mnie. Mam za dużo opłat. Nic się nie da zrobić.”</blockquote>
+      <div class="strz" aria-hidden="true"><i></i></div>
+      <blockquote class="nowe"><small>NOWE MYŚLENIE</small>„Co mogę zrobić, żeby było mnie stać? Gdzie jest możliwość? Jak znaleźć rozwiązanie?”</blockquote>
+    </div>
+    <p class="efekt"><b>Efekt:</b> to jak przełączenie guzika w głowie, z martwienia się na działanie.</p>
+  </div>
+</section>
+
+<section class="szary" id="gwarancja">
+  <div class="wrap gwar">
+    <div>
+      <p class="duza">100<span>DNI NA ZWROT</span></p>
+      <h2>Kupujesz spokojnie, bez ryzyka</h2>
+      <p class="lead">Jeśli książka nie spełni Twoich oczekiwań, oddamy Ci 100% zapłaconej kwoty, bez podawania przyczyny. Jesteśmy pewni jakości naszych publikacji.</p>
+    </div>
+    <ol class="kroki">
+      <li><b>Kupujesz bez stresu</b><p>Składasz zamówienie i od razu masz dostęp do publikacji.</p></li>
+      <li><b>Masz pełne 100 dni</b><p>Czytasz w swoim tempie. Jeśli książka nie jest dla Ciebie, możesz zgłosić zwrot.</p></li>
+      <li><b>Piszesz do wydawnictwa</b><p>Wystarczy wiadomość z adresu użytego przy zamówieniu na <a href="mailto:info@prawdziwysukces.pl">info@prawdziwysukces.pl</a>.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="wspolpraca">
+  <div class="wrap">
+    <div class="naglowek"><div><h2>Współpraca z wydawnictwem</h2><div class="linia" aria-hidden="true"></div></div></div>
+    <div class="wsp">
+      <article class="karta ciemna">
+        <p class="num">DLA AUTORÓW</p>
+        <h3>Masz pomysł na książkę?</h3>
+        <p>Ty tworzysz treść, my pomagamy dotrzeć do czytelników. Przygotowujemy książkę do sprzedaży, promujemy ją na stronie i w kampaniach, a Ty otrzymujesz wynagrodzenie za sprzedane egzemplarze.</p>
+        <ul><li>Rozwój osobisty</li><li>Psychologia sukcesu</li><li>Finanse osobiste</li><li>Przedsiębiorczość</li><li>Nawyki i mindset</li></ul>
+        <a class="btn btn-zloto" href="mailto:info@prawdziwysukces.pl">Wyślij propozycję książki</a>
+      </article>
+      <article class="karta">
+        <p class="num">PROGRAM PARTNERSKI</p>
+        <h3>Polecaj książki i zarabiaj</h3>
+        <p>Masz bloga, profil w mediach społecznościowych albo newsletter? Polecaj książki swoim odbiorcom przez link partnerski. Nie musisz prowadzić sklepu ani realizować zamówień. Warunki i rozliczenia są w programie webePartners.</p>
+        <ul><li>Blogerzy</li><li>Twórcy w social media</li><li>Autorzy newsletterów</li></ul>
+        <a class="btn btn-czarny" href="#wspolpraca">Sprawdź program</a>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="st">
+      <div>
+        <a class="logo" href="#" aria-label="PrawdziwySukces.pl">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="#0b0b0a" stroke="#c8a452" stroke-width="1.5"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#c8a452" stroke-opacity=".45" stroke-width=".8"/><text x="24" y="30.5" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="18" font-weight="600" fill="#ecd487">PS</text></svg>
+          <span><b>Prawdziwy<span>Sukces</span>.pl</b><small>INTERNETOWE WYDAWNICTWO</small></span>
+        </a>
+        <p class="opis">Publikujemy książki, które pomagają rozwijać sposób myślenia, podejmować lepsze decyzje i odważniej budować własny sukces.</p>
+      </div>
+      <div>
+        <h4>KONTAKT</h4>
+        <ul>
+          <li><a class="tel" href="tel:+48630430730">+48 630 430 730</a></li>
+          <li><a href="mailto:info@prawdziwysukces.pl">info@prawdziwysukces.pl</a></li>
+          <li>Krzysztof Trybulski &amp; Partners Group<br>ul. Chmielna 2/31, 00-020 Warszawa<br>NIP 796-279-76-43</li>
+        </ul>
+      </div>
+      <div>
+        <h4>DOKUMENTY</h4>
+        <ul>
+          <li><a href="#">Regulamin</a></li>
+          <li><a href="#">Polityka prywatności</a></li>
+          <li><a href="#">Obowiązek informacyjny RODO</a></li>
+          <li><a href="#gwarancja">Reklamacje i gwarancja</a></li>
+          <li><a href="#wspolpraca">Dla autorów</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="st-dol">
+      <span>&copy; 2026 Internetowe Wydawnictwo PrawdziwySukces.pl</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=prawdziwysukces.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<div class="pasek" aria-hidden="true">
+  <p class="t"><b>Największy w historii sekret...</b>Bestseller, 9,99 zł</p>
+  <a class="btn btn-zloto" href="#bestseller" tabindex="-1">Do koszyka</a>
+</div>
+
+<script>
+(function(){
+  var b=document.querySelector('.burger'),m=document.getElementById('mob');
+  function zamknij(){m.classList.remove('otw');b.setAttribute('aria-expanded','false');document.body.style.overflow=''}
+  b.addEventListener('click',function(){m.classList.add('otw');b.setAttribute('aria-expanded','true');document.body.style.overflow='hidden'});
+  m.querySelector('.zamknij').addEventListener('click',zamknij);
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',zamknij)});
+
+  // półki: przeciąganie myszą + strzałki
+  document.querySelectorAll('.polka').forEach(function(p){
+    var x0,s0,ciag=false,ruch=0;
+    p.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;ciag=true;ruch=0;x0=e.clientX;s0=p.scrollLeft;p.classList.add('ciagnie')});
+    window.addEventListener('pointermove',function(e){if(!ciag)return;ruch=Math.abs(e.clientX-x0);p.scrollLeft=s0-(e.clientX-x0)});
+    window.addEventListener('pointerup',function(){if(!ciag)return;ciag=false;p.classList.remove('ciagnie')});
+    p.addEventListener('click',function(e){if(ruch>6){e.preventDefault();ruch=0}},true);
+    p.addEventListener('dragstart',function(e){e.preventDefault()});
+  });
+  document.querySelectorAll('.strzalki button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var k=+btn.dataset.kier;
+      document.querySelectorAll('.polka').forEach(function(p){p.scrollBy({left:k*p.clientWidth*.8,behavior:'smooth'})});
+    });
+  });
+
+  // pasek zakupu: pokazuje się, gdy przyciski z pierwszego ekranu znikną z widoku
+  var pasek=document.querySelector('.pasek'),cta=document.querySelector('.hero .cta');
+  if('IntersectionObserver' in window&&cta){
+    new IntersectionObserver(function(w){pasek.classList.toggle('widac',!w[0].isIntersecting&&w[0].boundingClientRect.top<0)},{threshold:0}).observe(cta);
+  }
+})();
+</script>
+</body>
+</html>
